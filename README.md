@@ -3,7 +3,7 @@
 </p>
 
 # AdGuard Filter
-Letzter Update der Listen: 30.11.2026 01:00 Uhr.
+Letzter Update der Listen: 01.12.2026 01:00 Uhr.
 
 ## Einträge in den Listen
 Werbeblocker‑Filterliste: 28 Einträge  
