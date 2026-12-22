@@ -2,7 +2,7 @@
 ! Description: Filters optimized for malware, scam, phishing and tracking domains
 ! Author: Ralf Essbaumer
 ! Homepage: https://github.com/RalfEs73/ad-blocking-filter
-! Last modified: Mon, 21 Dec 2026 00:00:39 +0000
+! Last modified: Tue, 22 Dec 2026 00:00:39 +0000
 ! Expires: 1 day
 ! License: MIT
 
@@ -37,3 +37,4 @@
 ||vutereck.com^$all
 ||wejfhs.sbs^$all
 ||whitelist-vate-fenx-90.shlnk.site^$all
+||zenvulo.shop^$all
